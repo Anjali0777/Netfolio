@@ -26,5 +26,19 @@
       "distributed-systems"
     ],
     "repo": "https://github.com/Anjali0777/hotspot-ring"
+  },
+  {
+    "slug": "gapfill",
+    "week": 3,
+    "date": "2026-11-02",
+    "title": "Gapfill",
+    "summary": "Recovering an order book from a feed that drops packets: targeted gap-fill with snapshots cuts recovery traffic from 2.2M to 5k messages.",
+    "tags": [
+      "python",
+      "market-data",
+      "networking",
+      "property-testing"
+    ],
+    "repo": "https://github.com/Anjali0777/gapfill"
   }
 ]
