@@ -54,5 +54,19 @@
       "distributed-systems"
     ],
     "repo": "https://github.com/Anjali0777/retry-storm"
+  },
+  {
+    "slug": "citewise",
+    "week": 5,
+    "date": "2026-11-23",
+    "title": "Citewise",
+    "summary": "Cited question answering over long documents: structure-aware chunks and BM25 get the answer passage into context 89.7% of the time, up from 55.5%.",
+    "tags": [
+      "python",
+      "rag",
+      "search",
+      "fastapi"
+    ],
+    "repo": "https://github.com/Anjali0777/citewise"
   }
 ]
