@@ -40,5 +40,19 @@
       "property-testing"
     ],
     "repo": "https://github.com/Anjali0777/gapfill"
+  },
+  {
+    "slug": "retry-storm",
+    "week": 4,
+    "date": "2026-11-23",
+    "title": "Retry Storm",
+    "summary": "Why services stay down after an outage is fixed: retries alone keep a recovered system at 11% served; a bounded queue gets it to 96.7% in 2 s.",
+    "tags": [
+      "go",
+      "resilience",
+      "simulation",
+      "distributed-systems"
+    ],
+    "repo": "https://github.com/Anjali0777/retry-storm"
   }
 ]
