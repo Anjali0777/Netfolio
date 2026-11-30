@@ -68,5 +68,19 @@
       "fastapi"
     ],
     "repo": "https://github.com/Anjali0777/citewise"
+  },
+  {
+    "slug": "exactly-once-ledger",
+    "week": 6,
+    "date": "2026-11-30",
+    "title": "Exactly-Once Ledger",
+    "summary": "A crash-safe money ledger: a checksummed write-ahead log and idempotency keys post every transfer exactly once, across 2,000 crash-fuzz seeds.",
+    "tags": [
+      "typescript",
+      "distributed-systems",
+      "storage",
+      "payments"
+    ],
+    "repo": "https://github.com/Anjali0777/exactly-once-ledger"
   }
 ]
