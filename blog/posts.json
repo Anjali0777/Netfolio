@@ -82,5 +82,19 @@
       "payments"
     ],
     "repo": "https://github.com/Anjali0777/exactly-once-ledger"
+  },
+  {
+    "slug": "tailswap",
+    "week": 7,
+    "date": "2026-12-07",
+    "title": "Tailswap",
+    "summary": "Re-planning an airline's day after a hub outage: a time-space network flow beats greedy aircraft swapping by up to 12.8%, with a proven bound.",
+    "tags": [
+      "go",
+      "optimization",
+      "algorithms",
+      "aviation"
+    ],
+    "repo": "https://github.com/Anjali0777/tailswap"
   }
 ]
