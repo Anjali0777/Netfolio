@@ -96,5 +96,19 @@
       "aviation"
     ],
     "repo": "https://github.com/Anjali0777/tailswap"
+  },
+  {
+    "slug": "ratestream",
+    "week": 8,
+    "date": "2026-12-14",
+    "title": "Ratestream",
+    "summary": "Validating and indexing multi-GB health-plan price files in one streaming pass: 624 MB for a 1.2 GB file that json.load can't fit in 4 GB.",
+    "tags": [
+      "python",
+      "data-engineering",
+      "streaming",
+      "healthcare"
+    ],
+    "repo": "https://github.com/Anjali0777/ratestream"
   }
 ]
